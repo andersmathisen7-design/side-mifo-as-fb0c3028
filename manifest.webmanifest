@@ -1,0 +1,25 @@
+{
+  "name": "Mifo AS",
+  "short_name": "Mifo AS",
+  "description": "Mifo AS utfører elektrisk installasjonsarbeid for kunder i Molde. Ring eller send e-post for å avtale oppdrag.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f4d3a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
